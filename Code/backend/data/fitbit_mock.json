@@ -1,0 +1,46 @@
+{
+  "insights": [
+    {
+      "category": "Sleep",
+      "message": "You slept 6h 20m last night — below your 7h average. Try avoiding screens 30 minutes before bed 😴.",
+      "trend": "down",
+      "value": "6h 20m",
+      "suggestion": "Wind down earlier tonight."
+    },
+    {
+      "category": "Recovery",
+      "message": "Your HRV is up by 10%, indicating better recovery. Keep maintaining consistent hydration 💧.",
+      "trend": "up",
+      "value": "+10%",
+      "suggestion": "Stay hydrated and stretch post-workout."
+    },
+    {
+      "category": "Heartbeat",
+      "message": "Your resting heart rate is steady at 68 bpm — great consistency 💓.",
+      "trend": "steady",
+      "value": "68 bpm",
+      "suggestion": "Keep it up! Maintain balanced workouts."
+    },
+    {
+      "category": "Steps",
+      "message": "You've taken 5,230 steps today — a great start! Aim for a short walk after lunch 🏃‍♂️.",
+      "trend": "up",
+      "value": "5230 steps",
+      "suggestion": "Keep walking towards your daily goal!"
+    },
+    {
+      "category": "Energy",
+      "message": "You're feeling energetic at 82% ⚡. Maintain your momentum throughout the day.",
+      "trend": "up",
+      "value": "82%",
+      "suggestion": "Stay active and hydrated!"
+    },
+    {
+      "category": "Hydration",
+      "message": "You've consumed 1.4 liters of water so far. Aim for 2 liters for optimal hydration 💧.",
+      "trend": "neutral",
+      "value": "1.4 L",
+      "suggestion": "Drink a glass of water now!"
+    }
+  ]
+}

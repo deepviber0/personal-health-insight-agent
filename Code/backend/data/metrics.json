@@ -1,0 +1,28 @@
+{
+  "metrics": [
+    {
+      "name": "Sleep",
+      "value": 6.33
+    },
+    {
+      "name": "Recovery",
+      "value": 10.0
+    },
+    {
+      "name": "Heartbeat",
+      "value": 68.0
+    },
+    {
+      "name": "Steps",
+      "value": 5230.0
+    },
+    {
+      "name": "Energy",
+      "value": 82.0
+    },
+    {
+      "name": "Hydration",
+      "value": 1.4
+    }
+  ]
+}
